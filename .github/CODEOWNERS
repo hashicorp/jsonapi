@@ -3,7 +3,7 @@
 
 # Default owners
 * @hashicorp/team-ip-compliance
-* @hashicorp/tf-core-cloud
+* @hashicorp/team-tf-core-cloud
 
 # Add override rules below. Each line is a file/folder pattern followed by one or more owners.
 # Being an owner means those groups or individuals will be added as reviewers to PRs affecting
