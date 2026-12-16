@@ -2,7 +2,6 @@
 # More on CODEOWNERS files: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-code-owners
 
 # Default owners
-* @hashicorp/team-ip-compliance
 * @hashicorp/tf-core-cloud
 
 # Add override rules below. Each line is a file/folder pattern followed by one or more owners.
